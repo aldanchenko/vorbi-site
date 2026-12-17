@@ -1,214 +1,313 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vorbi — Learn Romanian</title>
-  <meta name="description" content="Learn Romanian grammar and essential phrases with structured lessons and interactive exercises. Perfect for expats and newcomers." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vorbi — Learn Romanian: grammar, verbs &amp; phrases</title>
+<meta name="description" content="Learn Romanian with clear grammar lessons, 25 dialogues you speak, a 1500-word dictionary and 304 conjugated verbs. Offline, no ads, no subscription.">
+<link rel="canonical" href="https://aldanchenko.github.io/vorbi-site/">
+<link rel="alternate" hreflang="en" href="https://aldanchenko.github.io/vorbi-site/">
+<link rel="alternate" hreflang="ru" href="https://aldanchenko.github.io/vorbi-site/ru/">
+<link rel="alternate" hreflang="uk" href="https://aldanchenko.github.io/vorbi-site/uk/">
+<link rel="alternate" hreflang="x-default" href="https://aldanchenko.github.io/vorbi-site/">
+<meta name="apple-itunes-app" content="app-id=6777660039">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vorbi">
+<meta property="og:title" content="Vorbi — Learn Romanian: grammar, verbs &amp; phrases">
+<meta property="og:description" content="Learn Romanian with clear grammar lessons, 25 dialogues you speak, a 1500-word dictionary and 304 conjugated verbs. Offline, no ads, no subscription.">
+<meta property="og:url" content="https://aldanchenko.github.io/vorbi-site/">
+<meta property="og:image" content="https://aldanchenko.github.io/vorbi-site/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=3f9b8ab7">
+<script>(function(){var s;try{s=localStorage.getItem('vorbi-lang')}catch(e){}
+if(s){if(s==='ru'||s==='uk')location.replace(s+'/');return}
+var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];
+for(var i=0;i<l.length;i++){var c=String(l[i]).toLowerCase().slice(0,2);
+if(c==='en')return;if(c==='ru'||c==='uk'){location.replace(c+'/');return}}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Vorbi","alternateName":"Vorbi: Learn Romanian","url":"https://aldanchenko.github.io/vorbi-site/","description":"Learn Romanian with clear grammar lessons, 25 dialogues you speak, a 1500-word dictionary and 304 conjugated verbs. Offline, no ads, no subscription.","inLanguage":["en","ru","uk"],"operatingSystem":"iOS, iPadOS, Android","applicationCategory":"EducationalApplication","downloadUrl":["https://apps.apple.com/app/id6777660039","https://play.google.com/store/apps/details?id=ua.danchenko.vorbi"],"installUrl":["https://apps.apple.com/app/id6777660039","https://play.google.com/store/apps/details?id=ua.danchenko.vorbi"],"image":"https://aldanchenko.github.io/vorbi-site/assets/img/apple-touch-icon.png","screenshot":"https://aldanchenko.github.io/vorbi-site/assets/img/og-en.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Vorbi free?","acceptedAnswer":{"@type":"Answer","text":"You can start for free: today’s session, the trial lesson and lessons 1–5, 3 dialogues with their roleplay, 4 practice sets, a listening set, 3 phrase categories, 100 dictionary words and six fully conjugated verbs. Vorbi Pro opens the rest with one payment."}},{"@type":"Question","name":"Is there a subscription?","acceptedAnswer":{"@type":"Answer","text":"No. Vorbi Pro is a single in-app purchase that opens every lesson, dialogue, word, verb and phrase category — once, for good. Nothing renews."}},{"@type":"Question","name":"What level will it take me to?","acceptedAnswer":{"@type":"Answer","text":"From your first word to about A2: the alphabet and pronunciation, articles and gender, plurals and agreement, the past, the future and the subjunctive, reflexive verbs and the genitive-dative."}},{"@type":"Question","name":"Does it work for Moldova?","acceptedAnswer":{"@type":"Answer","text":"Yes. Romanian is the official language of Moldova as well as Romania, so what you learn works the same in Chișinău as in Bucharest."}},{"@type":"Question","name":"Do I need an account or an internet connection?","acceptedAnswer":{"@type":"Answer","text":"Neither. There is no account, and lessons, exercises, the dictionary and phrases all work offline. Only buying or restoring Vorbi Pro needs a connection — and, on Android, answering aloud, because the phone’s speech recognition usually works over the internet."}},{"@type":"Question","name":"Which devices does it run on?","acceptedAnswer":{"@type":"Answer","text":"iPhone and iPad (App Store) and Android (Google Play). iCloud sync between devices works on iPhone and iPad only."}}]}</script>
 </head>
 <body>
 
-  <!-- NAV -->
-  <header class="nav">
-    <div class="container nav__inner">
-      <a href="/" class="nav__logo">
-        <span class="nav__logo-icon">🇷🇴</span>
-        <span class="nav__logo-text">Vorbi</span>
-      </a>
-      <nav class="nav__links">
-        <a href="#features">Features</a>
-        <a href="#screenshots">Screenshots</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-      </nav>
-    </div>
-  </header>
+<header class="nav">
+  <div class="container nav__inner">
+    <a href="" class="nav__logo"><img src="assets/img/icon-128.png" width="32" height="32" alt=""><span>Vorbi</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="articles/">Articles</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language"><a href="./" hreflang="en" lang="en" data-lang="en" title="English" aria-current="page">EN</a><a href="ru/" hreflang="ru" lang="ru" data-lang="ru" title="Русский">RU</a><a href="uk/" hreflang="uk" lang="uk" data-lang="uk" title="Українська">UK</a></div>
+  </div>
+</header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero__inner">
-      <div class="hero__text">
-        <div class="hero__badge">Romanian Language Learning</div>
-        <h1 class="hero__title">Learn Romanian,<br /><span class="accent">the right way</span></h1>
-        <p class="hero__subtitle">
-          Structured grammar lessons, essential everyday phrases, and interactive exercises — all in one app. Built for expats, newcomers, and anyone starting their Romanian journey.
-        </p>
-        <div class="hero__cta">
-          <a href="https://apps.apple.com/app/id6777660039" class="btn btn--store">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            Download on the App Store
-          </a>
-        </div>
-        <p class="hero__note">Free to start · iOS</p>
-      </div>
-      <div class="hero__phone">
-        <div class="phone-frame">
-          <img
-            src="assets/screenshots/phone-1.png"
-            alt="Vorbi lesson roadmap"
-            class="phone-screen"
-          />
-        </div>
-      </div>
+<main>
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <p class="hero__badge">iPhone, iPad &amp; Android</p>
+      <h1 class="hero__title">Learn Romanian, <span class="accent">with the grammar explained</span></h1>
+      <p class="hero__subtitle">
+        Clear lessons, dialogues where you say half the lines, a 1500-word dictionary and 304 verbs conjugated in full.
+        Built for expats and newcomers in Romania and Moldova.
+      </p>
+      <div class="hero__cta"><div class="stores"><a class="btn-store btn-store--large" href="https://apps.apple.com/app/id6777660039"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="btn-store btn-store--large" href="https://play.google.com/store/apps/details?id=ua.danchenko.vorbi"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div></div>
+      <p class="hero__note">Free to start · No account · No ads · No subscription</p>
     </div>
-  </section>
+    <div class="hero__media">
+      <img class="shot shot--hero" src="assets/img/shots/en/01.webp" width="540" height="960" alt="Vorbi’s Learn screen: today’s session, the streak and the lesson roadmap" fetchpriority="high">
+    </div>
+  </div>
+</section>
 
-  <!-- FEATURES -->
-  <section class="features" id="features">
-    <div class="container">
-      <h2 class="section-title">Everything you need to speak Romanian</h2>
-      <p class="section-subtitle">From the alphabet to full sentences — a complete learning path.</p>
-      <div class="features__grid">
-        <div class="feature-card">
-          <div class="feature-card__icon">📚</div>
-          <h3>Structured Lessons</h3>
-          <p>26 lessons across 6 parts — from the alphabet and pronunciation to the past, the subjunctive, and sentences you build yourself.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">🧠</div>
-          <h3>Interactive Exercises</h3>
-          <p>Multiple choice, word order, fill-in-the-blank, and matching pairs. Learn by doing, not just reading.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">💬</div>
-          <h3>Essential Phrases</h3>
-          <p>Real-life categories: cafes, shopping, medical, family, work. Practice with flashcards or quiz mode.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">💡</div>
-          <h3>Built-in Theory</h3>
-          <p>Tap the lightbulb during any exercise to instantly review the grammar rule — without losing your place.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">🌍</div>
-          <h3>3 Interface Languages</h3>
-          <p>Study in English, Russian, or Ukrainian. The app adapts to your native language for clearer explanations.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">🌙</div>
-          <h3>Dark Mode</h3>
-          <p>Full dark mode support — automatic, light, or dark. Easy on the eyes at any hour.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">🎭</div>
-          <h3>Dialogues You Speak</h3>
-          <p>12 real conversations — a cafe, a neighbour, the pharmacy, a job interview. The other person talks; your half is yours to say, by tile, keyboard, or out loud.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">📖</div>
-          <h3>Dictionary &amp; Verbs</h3>
-          <p>543 words with Cyrillic transcription and example sentences you can hear, plus 81 verbs conjugated in full — the tables textbooks hide at the back.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-card__icon">☁️</div>
-          <h3>Your Progress Follows You</h3>
-          <p>Start a lesson on the iPhone, carry on from the same place on the iPad. Sync runs on your own iCloud — no account, no server of ours.</p>
-        </div>
-      </div>
-      <p class="section-subtitle features__note">
-        No account, no sign-in, no ads, and no tracking across other apps. Your
-        lessons and progress live on your device. The app sends anonymous usage
-        statistics and crash reports — never anything you type or say, and
-        nothing that points back to you — processed in the European Union.
-        <a href="privacy.html">How this works</a>.
+<section class="section section--alt" id="today">
+  <div class="container split">
+    <div>
+      <h2 class="section-title section-title--left">A few minutes a day</h2>
+      <p class="lead">
+        One button on Learn starts today’s session: the review that is due from grammar, words and phrases,
+        plus the next few questions of your lesson — fifteen questions in all.
+        Short on time? The quick session is ten questions, mostly picking an answer.
+      </p>
+      <p class="lead">
+        When the session reaches a new lesson, it starts with a short paragraph rather than a page of theory.
+        The reminder opens the session straight away, and it tells you what you have done, not what you stand to lose.
       </p>
     </div>
-  </section>
+    <ul class="checks">
+      <li>Review from all three schedules: grammar, words, phrases</li>
+      <li>New material in small steps, in course order</li>
+      <li>Words asked the way speaking needs them: seen, then heard, then built</li>
+      <li>Done for the day? Another session from what is left</li>
+    </ul>
+  </div>
+</section>
 
-  <!-- SCREENSHOTS -->
-  <section class="screenshots" id="screenshots">
-    <div class="container">
-      <h2 class="section-title">See it in action</h2>
-      <p class="section-subtitle">A clean, distraction-free learning experience.</p>
+<section class="section" id="voice">
+  <div class="container split">
+    <div>
+      <h2 class="section-title section-title--left">One natural voice, offline</h2>
+      <p class="lead">
+        Every dictionary word and example, every phrase and dialogue line, the answers of lessons and practice,
+        and all 6,280 verb forms — over 10,000 recordings in one natural neural voice, shipped inside the app.
+      </p>
     </div>
-    <div class="screenshots__scroll">
-      <div class="screenshots__track">
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-1.png" alt="Lesson roadmap" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-2.png" alt="Theory screen" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-3.png" alt="Exercise - incorrect" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-4.png" alt="Exercise - correct" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-5.png" alt="Theory hint bottom sheet" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-6.png" alt="Phrases - Cafes" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-7.png" alt="Practice mode" />
-        </div>
-        <div class="phone-frame phone-frame--small">
-          <img src="assets/screenshots/phone-8.png" alt="Phrase quiz" />
-        </div>
+    <ul class="checks">
+      <li>A word speaks as you open it; the right answer once you check</li>
+      <li>Automatic audio can be switched off in Profile</li>
+      <li>Hold the speaker for the slow version</li>
+      <li>Lessons 1–5 can also be listened to: audio lessons with pauses to answer aloud</li>
+    </ul>
+  </div>
+</section>
+<section class="section" id="features">
+  <div class="container">
+    <h2 class="section-title">Everything you need to speak Romanian</h2>
+    <p class="section-subtitle">From the alphabet to the subjunctive — one course, in order, with practice after every rule.</p>
+    <div class="features__grid">
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">📚</div>
+        <h3>26 lessons of real grammar</h3>
+        <p>Plus a one-minute trial lesson. From the alphabet and noun gender to the parts nobody explains properly: the article at the end of the word, perfect compus and the imperfect, the subjunctive, the genitive-dative with al / a / ai / ale.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">✍️</div>
+        <h3>1,520 exercises</h3>
+        <p>Twenty in every lesson — multiple choice, sentences from word tiles, blanks, matching pairs — and 25 practice sets with 1,000 sentences to build yourself.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">🎭</div>
+        <h3>25 dialogues you speak</h3>
+        <p>A café, the market, the doctor, a 112 call, a job interview. The other person talks; your line arrives in your own language, and the Romanian has to come from you — by tiles, keyboard or out loud.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">📖</div>
+        <h3>A 1,500-word dictionary</h3>
+        <p>Three levels of 500 — core, everyday, confident — chosen by how often the words are really spoken. 972 come with an example sentence you can hear.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">🧩</div>
+        <h3>304 verbs, fully conjugated</h3>
+        <p>Present, past, future and subjunctive, with a trainer. The stem changes you cannot guess from the infinitive are marked; reflexives keep their pronoun: mă duc, m-am dus.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">🔁</div>
+        <h3>Spaced repetition</h3>
+        <p>Grammar, words and phrases come back just before you would forget them. A word is built from its letters inside a real sentence, not merely recognised.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">💬</div>
+        <h3>271 phrases, 11 situations</h3>
+        <p>Meeting people, cafés, shops, the doctor and the pharmacy, transport, renting a flat, the market, the car. Hold the speaker to hear it slowly.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">👂</div>
+        <h3>Train your ear</h3>
+        <p>casă or casa, nas or naș, ban or bani — pick which one you heard. These endings carry the article, the gender and the plural. Then dictation, with missing diacritics forgiven.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">🎯</div>
+        <h3>Your mistakes, kept aside</h3>
+        <p>Everything you got wrong is collected in one place to practise again — exactly those questions, not a random repeat.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">🌍</div>
+        <h3>Three interface languages</h3>
+        <p>Every explanation in English, Russian or Ukrainian. Switch any time in Profile → Settings.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">🔒</div>
+        <h3>Private and offline</h3>
+        <p>No account, no ads, no tracking across apps. Your progress lives on your device; with Vorbi Pro it follows you between iPhone and iPad through your own iCloud.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-card__icon" aria-hidden="true">📱</div>
+        <h3>Widgets and dark mode</h3>
+        <p>A phrase of the day on the home screen that changes at midnight on its own, a reminder at the time your Romanian happens, and a full dark theme.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- HOW IT WORKS -->
-  <section class="how" id="how">
-    <div class="container">
-      <h2 class="section-title">How it works</h2>
-      <div class="how__steps">
-        <div class="how__step">
-          <div class="how__step-num">1</div>
-          <h3>Choose your language</h3>
-          <p>Pick English, Russian, or Ukrainian as your learning language on first launch.</p>
-        </div>
-        <div class="how__step-arrow">→</div>
-        <div class="how__step">
-          <div class="how__step-num">2</div>
-          <h3>Follow the roadmap</h3>
-          <p>Complete structured lessons in order — from basics to advanced grammar topics.</p>
-        </div>
-        <div class="how__step-arrow">→</div>
-        <div class="how__step">
-          <div class="how__step-num">3</div>
-          <h3>Practice phrases</h3>
-          <p>Use flashcards or quiz mode on real-life phrase categories for everyday situations.</p>
-        </div>
+<section class="section section--alt screenshots" id="screenshots">
+  <div class="container">
+    <h2 class="section-title">See it in action</h2>
+    <p class="section-subtitle">A calm, distraction-free place to learn.</p>
+  </div>
+  <div class="screenshots__scroll" tabindex="0" aria-label="Screenshots">
+    <div class="screenshots__track">
+      <img class="shot" src="assets/img/shots/en/01.webp" width="540" height="960" alt="Learn: today’s session and the lesson roadmap" loading="lazy" decoding="async">
+      <img class="shot" src="assets/img/shots/en/02.webp" width="540" height="960" alt="A grammar explanation with examples" loading="lazy" decoding="async">
+      <img class="shot" src="assets/img/shots/en/03.webp" width="540" height="960" alt="An exercise with instant feedback" loading="lazy" decoding="async">
+      <img class="shot" src="assets/img/shots/en/04.webp" width="540" height="960" alt="Phrases for real-life situations" loading="lazy" decoding="async">
+      <img class="shot" src="assets/img/shots/en/05.webp" width="540" height="960" alt="Dictionary and verb conjugation tables" loading="lazy" decoding="async">
+      <img class="shot" src="assets/img/shots/en/06.webp" width="540" height="960" alt="Review of your mistakes" loading="lazy" decoding="async">
+      <img class="shot" src="assets/img/shots/en/07.webp" width="540" height="960" alt="Vorbi in dark mode" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-col">
+    <div class="panel">
+      <h2>Who it’s for</h2>
+      <p>Expats in Romania, newcomers in Moldova learning the state language, mixed families — anyone who needs Romanian for everyday life rather than for a holiday.</p>
+      <p>Romanian is the official language of both countries, so Vorbi works the same in Bucharest or Chișinău.</p>
+    </div>
+    <div class="panel">
+      <h2>What’s not here</h2>
+      <p>No mascots, no XP grinding, no AI tutor pretending to know your language, and no subscription.</p>
+      <p>Built by one independent developer, not a venture-funded edtech company.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="pricing">
+  <div class="container">
+    <h2 class="section-title">Start free, unlock once</h2>
+    <p class="section-subtitle">The free part is a real course start, not a demo.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <ul class="checks checks--small">
+          <li>Today’s session</li>
+          <li>The trial lesson and lessons 1–5</li>
+          <li>3 dialogues with their roleplay</li>
+          <li>4 practice sets and a listening set</li>
+          <li>3 phrase categories</li>
+          <li>100 dictionary words and 6 conjugated verbs</li>
+        </ul>
+      </div>
+      <div class="plan plan--pro">
+        <h3>Vorbi Pro <span class="plan__tag">one payment</span></h3>
+        <ul class="checks checks--small">
+          <li>Lessons 6–26</li>
+          <li>All 25 dialogues</li>
+          <li>All 1,500 words and 304 verbs</li>
+          <li>All 11 phrase categories and 25 practice sets</li>
+          <li>iCloud sync between iPhone and iPad</li>
+          <li>No subscription — yours for good</li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CTA -->
-  <section class="cta-section">
-    <div class="container cta-section__inner">
-      <div class="cta-section__flag">🇷🇴</div>
-      <h2>Start speaking Romanian today</h2>
-      <p>First 5 lessons free. No account required.</p>
-      <a href="https://apps.apple.com/app/id6777660039" class="btn btn--store btn--large">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-        Download on the App Store
-      </a>
+<section class="section" id="faq">
+  <div class="container container--text">
+    <h2 class="section-title">Questions</h2>
+    <div class="faq">
+      <details><summary>Is Vorbi free?</summary><p>You can start for free: today’s session, the trial lesson and lessons 1–5, 3 dialogues with their roleplay, 4 practice sets, a listening set, 3 phrase categories, 100 dictionary words and six fully conjugated verbs. Vorbi Pro opens the rest with one payment.</p></details>
+      <details><summary>Is there a subscription?</summary><p>No. Vorbi Pro is a single in-app purchase that opens every lesson, dialogue, word, verb and phrase category — once, for good. Nothing renews.</p></details>
+      <details><summary>What level will it take me to?</summary><p>From your first word to about A2: the alphabet and pronunciation, articles and gender, plurals and agreement, the past, the future and the subjunctive, reflexive verbs and the genitive-dative.</p></details>
+      <details><summary>Does it work for Moldova?</summary><p>Yes. Romanian is the official language of Moldova as well as Romania, so what you learn works the same in Chișinău as in Bucharest.</p></details>
+      <details><summary>Do I need an account or an internet connection?</summary><p>Neither. There is no account, and lessons, exercises, the dictionary and phrases all work offline. Only buying or restoring Vorbi Pro needs a connection — and, on Android, answering aloud, because the phone’s speech recognition usually works over the internet.</p></details>
+      <details><summary>Which devices does it run on?</summary><p>iPhone and iPad (App Store) and Android (Google Play). iCloud sync between devices works on iPhone and iPad only.</p></details>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <span class="nav__logo-icon">🇷🇴</span>
-        <span>Vorbi</span>
-      </div>
-      <nav class="footer__links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="support.html">Support</a>
-      </nav>
-      <p class="footer__copy">&copy; 2026 Vorbi. All rights reserved.</p>
-    </div>
-  </footer>
+<section class="section section--alt" id="articles">
+  <div class="container">
+    <h2 class="section-title">Learning Romanian: articles</h2>
+    <p class="section-subtitle">Where to start, the grammar that trips everyone up, and the phrases you need first.</p>
+    <div class="article-cards">
+  <a class="article-card" href="articles/how-to-learn-romanian/">
+    <h3>How to learn Romanian from scratch: 8 tips that actually work</h3>
+    <p>Where to start with Romanian: sounds and letters, the words people really say, the grammar you can’t guess, and a daily habit. A practical plan for beginners.</p>
+    <span class="article-card__more">6 min read →</span>
+  </a>
+  <a class="article-card" href="articles/romanian-definite-article/">
+    <h3>The Romanian definite article: why casă and casa are different words</h3>
+    <p>In Romanian, “the” goes on the end of the word: casă → casa, băiat → băiatul. The endings, the plural, when the article disappears, and how to hear it.</p>
+    <span class="article-card__more">4 min read →</span>
+  </a>
+  <a class="article-card" href="articles/romanian-phrases-for-everyday-life/">
+    <h3>40 Romanian phrases for everyday life</h3>
+    <p>The Romanian you need first: what to say when you don’t understand, greetings, the café, the shop, transport, the doctor and home — 40 phrases with translations.</p>
+    <span class="article-card__more">4 min read →</span>
+  </a>
+</div>
+  </div>
+</section>
 
+<section class="cta-section">
+  <div class="container cta-section__inner">
+    <img src="assets/img/icon-128.png" width="72" height="72" alt="" class="cta-section__icon">
+    <h2>Start speaking Romanian today</h2>
+    <p>The first lessons are free. No account needed.</p>
+    <div class="stores"><a class="btn-store btn-store--light btn-store--large" href="https://apps.apple.com/app/id6777660039"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="btn-store btn-store--light btn-store--large" href="https://play.google.com/store/apps/details?id=ua.danchenko.vorbi"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="" class="footer__brand"><img src="assets/img/icon-128.png" width="28" height="28" alt=""><span>Vorbi</span></a>
+    <nav class="footer__links">
+      <a href="articles/">Articles</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+    <p class="footer__langs"><a href="" hreflang="en" lang="en" data-lang="en">English</a> · <a href="ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a> · <a href="uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></p>
+    <p class="footer__copy"><a href="mailto:alex.d.code@icloud.com">alex.d.code@icloud.com</a> · &copy; 2026 Vorbi. All rights reserved.</p>
+    <p class="footer__copy">Made by <a href="https://alex-d-code.github.io/">alex.d.code</a></p>
+  </div>
+</footer>
+<script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('vorbi-lang',a.dataset.lang)}catch(e){}})});</script>
 </body>
 </html>
